@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Deckly – free flashcards, no limits</title>
+<meta name="description" content="Deckly is a free flashcards app for Android: unlimited decks and cards, spaced repetition, hands-free audio mode, photo to cards and Leben in Deutschland decks. No ads, no account, works offline.">
+<link rel="icon" href="/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d0e18);--ink:light-dark(#14110f,#ecebf5);--mute:light-dark(#555a66,#a9a8b8);--brand:#4f46e5;--deep:#312e81;--soft:light-dark(#eef0ff,#1a1b33);--good:#16a34a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:linear-gradient(135deg,var(--brand),var(--deep));color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:center;padding-top:28px;padding-bottom:64px}
+.nav{display:flex;align-items:center;gap:12px;padding:18px 20px;max-width:1140px;margin:0 auto;color:#fff}
+.nav img{width:36px;height:36px;border-radius:9px}
+.nav b{font-size:20px;flex:1}
+.nav a{text-decoration:none;opacity:.9;font-size:15px;margin-left:16px}
+h1{font-size:clamp(34px,5vw,52px);line-height:1.05;margin:0 0 16px;font-weight:800}
+.hero p{font-size:19px;opacity:.92;margin:0 0 28px;max-width:34em}
+.cta{display:inline-flex;align-items:center;gap:10px;background:#fff;color:var(--deep);font-weight:800;padding:14px 22px;border-radius:12px;text-decoration:none;min-height:48px}
+.cta:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.note{display:block;margin-top:12px;font-size:14px;opacity:.8}
+.phone{justify-self:center;width:min(300px,100%);aspect-ratio:9/18;background:#0d0e18;border-radius:36px;padding:14px;box-shadow:0 30px 60px rgba(0,0,0,.35)}
+.screen{height:100%;border-radius:24px;background:#1a1b33;display:flex;flex-direction:column;padding:18px;gap:12px;color:#ecebf5}
+.screen .top{font-weight:800;font-size:18px}
+.card{flex:1;background:#262850;border-radius:18px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:16px;gap:10px}
+.card .q{font-size:22px;font-weight:600}
+.card hr{width:70%;border:0;border-top:1px solid #4a4c80}
+.card .a{color:#a5b4fc;font-size:18px}
+.rate{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.rate span{border-radius:10px;padding:8px 0;text-align:center;font-size:12px;font-weight:600;color:#fff}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.phone{width:240px}.nav a{display:none}}
+</style>
+<header class="hero">
+  <nav class="nav"><img src="/icon.png" alt=""><b>Deckly</b><a href="#features">Features</a><a href="#pro">Pro</a><a href="/privacy/">Privacy</a></nav>
+  <div class="wrap">
+    <div>
+      <h1>Flashcards that stay free. No limits, no ads.</h1>
+      <p>Unlimited decks and cards, spaced repetition and four study modes – free forever. Learn hands-free while driving, turn a photo into cards, and pass the German citizenship test.</p>
+      <a class="cta" href="https://play.google.com/store/apps/details?id=com.pozivai.deckly">▶ Get it on Google Play</a>
+      <span class="note">Android · works offline · no account needed</span>
+    </div>
+    <div class="phone" aria-hidden="true">
+      <div class="screen">
+        <div class="top">English A2 · Learn</div>
+        <div class="card"><div class="q">to find out</div><hr><div class="a">дізнатися</div></div>
+        <div class="rate"><span style="background:#dc2626">Again</span><span style="background:#d97706">Hard</span><span style="background:#16a34a">Good</span><span style="background:#2563eb">Easy</span></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<style>
+section{padding:64px 0}
+h2{font-size:clamp(28px,3.5vw,38px);line-height:1.1;margin:0 0 12px}
+.lead{color:var(--mute);margin:0 0 32px;max-width:40em}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.f{background:var(--soft);border-radius:18px;padding:22px}
+.f h3{margin:0 0 6px;font-size:19px}
+.f p{margin:0;color:var(--mute);font-size:16px}
+.f .i{font-size:28px}
+</style>
+<section id="features">
+  <div class="wrap">
+    <h2>Everything for studying is free</h2>
+    <p class="lead">We read 1,692 negative reviews of popular flashcard apps. People were tired of paywalls, daily limits, ads and lost decks. Deckly fixes exactly that.</p>
+    <div class="grid" id="feat"></div>
+  </div>
+</section>
+
+<style>
+.pro{background:var(--soft)}
+.pro .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:start}
+.price{background:var(--brand);color:#fff;border-radius:22px;padding:28px}
+.price .big{font-size:44px;font-weight:800;line-height:1}
+.price ul{padding-left:20px;margin:16px 0 0}
+.price li{margin:6px 0}
+@media(max-width:760px){.pro .wrap{grid-template-columns:1fr}}
+</style>
+<section id="pro" class="pro">
+  <div class="wrap">
+    <div>
+      <h2>Deckly Pro: pay once, keep forever</h2>
+      <p class="lead">No subscription. Every new install gets Pro free for 30 days, and the core app stays free after that.</p>
+      <div class="grid" id="profeat" style="grid-template-columns:minmax(0,1fr)"></div>
+    </div>
+    <div class="price">
+      <div class="big">One payment</div>
+      <p style="margin:8px 0 0;opacity:.9">Launch price in Google Play. No renewals, no surprises.</p>
+      <ul>
+        <li>Future Pro features included</li>
+        <li>Restore on a new phone with your Google account</li>
+        <li>Free plan keeps unlimited decks and cards</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<style>
+footer{padding:36px 0;color:var(--mute);font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between}
+footer a{text-decoration:underline}
+</style>
+<footer>
+  <div class="wrap">
+    <span>© 2026 Pozivai Marketing, Kassel, Germany · pozivaimarketing@gmail.com</span>
+    <span><a href="/privacy/">Privacy policy</a> · <a href="/terms/">Terms of use</a></span>
+  </div>
+</footer>
+
+<script>
+{
+const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const tile=([i,h,p])=>`<div class="f"><div class="i">${i}</div><h3>${esc(h)}</h3><p>${esc(p)}</p></div>`;
+const feat=[
+ ['♾','Unlimited and free','No daily card limit, no limit on decks, no locked study modes.'],
+ ['🧠','Spaced repetition','Rate Again, Hard, Good or Easy and Deckly plans the next review.'],
+ ['🎯','Four study modes','Learn, Cards, Test and Write, with "repeat mistakes" after every round.'],
+ ['📥','Import from Quizlet','Paste your exported set or open a CSV / TXT file. Export to CSV any time.'],
+ ['🔊','Listen in 17 languages','Text-to-speech on every card, both directions.'],
+ ['🔒','Your data stays yours','Works offline, no account, one-file backup to Google Drive.']
+];
+const pro=[
+ ['🎧','Hands-free audio mode','Deckly reads the question, pauses, then reads the answer – learn while driving or walking.'],
+ ['📷','Photo → cards','Snap a word list or textbook page. Recognizes Ukrainian, Russian, English and German on your phone.'],
+ ['📚','Leben in Deutschland','Einbürgerungstest decks with translations into Ukrainian, Russian, English, Turkish and more. First 100 questions free.']
+];
+document.getElementById('feat').innerHTML=feat.map(tile).join('');
+document.getElementById('profeat').innerHTML=pro.map(tile).join('');
+}
+</script>
+</body>
+</html>
